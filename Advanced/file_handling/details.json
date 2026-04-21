@@ -1,0 +1,17 @@
+[
+    {
+        "name": "mishra",
+        "age": 30,
+        "country": "india"
+    },
+    {
+        "name": "yash",
+        "age": 20,
+        "country": "india"
+    },
+    {
+        "name": "ankit",
+        "age": 32,
+        "country": "america"
+    }
+]
